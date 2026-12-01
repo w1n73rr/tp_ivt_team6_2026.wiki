@@ -590,7 +590,7 @@ Single-choice — пропуск: 0 баллов.
 
 [История прохождения](https://github.com/w1n73rr/tp_ivt_team6_2026/wiki/Sfera-1247)
 
-[Дефект формата времени](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-160)
+[Дефект формата времени](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/158)
 
 
 ---

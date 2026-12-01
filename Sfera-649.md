@@ -66,7 +66,7 @@
 
 [Релиз, регресс и демонстрация](https://github.com/w1n73rr/tp_ivt_team6_2026/wiki/Sfera-1199)
 
-[Контроль комплекта приёмки](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-172)
+[Контроль комплекта приёмки](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/170)
 
 
 ---

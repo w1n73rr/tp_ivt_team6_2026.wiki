@@ -16,7 +16,7 @@
 
 Ратмир прикладывает к карточке Backend-документации прямые ссылки на статьи Backend и БД, путь к миграциям, краткую схему сервисов и проверку README другим участником. Обзорный раздел служит точкой входа.
 
-[Задача обновления Backend и БД](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-152)
+[Задача обновления Backend и БД](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/151)
 
 ## Выпуск и технические доказательства · 30 ноября
 
@@ -26,11 +26,11 @@
 
 [README на проверенной ревизии](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/605c6228e71b8a7b8eaa09bf576afe9be4e42dd9/README.md)
 
-[Приёмочная документация и схема](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-170)
+[Приёмочная документация и схема](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/168)
 
-[Защитные проверки на релизном SHA](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-171)
+[Защитные проверки на релизном SHA](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/169)
 
-[Release notes и единая точка входа](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-172)
+[Release notes и единая точка входа](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/170)
 
 Перед приёмкой сверить фактические Swagger, SHA стенда, опубликованные порты, провайдера и результаты запуска другим участником. Схема и ограничения должны относиться к одному тегу.
 

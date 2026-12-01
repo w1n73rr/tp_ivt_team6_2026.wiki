@@ -2,7 +2,7 @@
 
 # 1. Макет страницы "Мои материалы"
 
-![image-20261011-182122741.png](assets/8534b570-517c-429f-beb2-7117a01bab33.png)
+![image-20261011-182122741.png](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/8534b570-517c-429f-beb2-7117a01bab33.png)
 
 
 

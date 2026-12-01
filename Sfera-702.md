@@ -35,7 +35,7 @@
 
 ## Структура
 
-![ty3-database-schema.png](assets/9c997983-3bbb-49ea-8125-b0d153e35cfd.png)
+![ty3-database-schema.png](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/9c997983-3bbb-49ea-8125-b0d153e35cfd.png)
 
 ### Внешние ключи
 

@@ -10,7 +10,7 @@
 
 ## Объём работ
 
-История [№131](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-131): API, FE и QA по завершённым попыткам и доступу после удаления теста. Профиль [№132](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-132): ник, смена пароля и отзыв прежней сессии. По результатам [№126](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-126) исправляем главную подтверждённую причину сбоев генерации. FE-остаток текущего спринта переносим существующими карточками после ревью.
+История [№131](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/130): API, FE и QA по завершённым попыткам и доступу после удаления теста. Профиль [№132](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/131): ник, смена пароля и отзыв прежней сессии. По результатам [№126](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/125) исправляем главную подтверждённую причину сбоев генерации. FE-остаток текущего спринта переносим существующими карточками после ревью.
 
 ## Приёмка и итог
 
@@ -24,41 +24,41 @@
 
 ### Must · История тестов
 
-[История №131](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-131) — в отдельном эпике страницы «История тестов»
+[История №131](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/130) — в отдельном эпике страницы «История тестов»
 
-[BE: список завершённых попыток](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-143) — блокирующий, перед интеграцией FE нужен согласованный API
+[BE: список завершённых попыток](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/142) — блокирующий, перед интеграцией FE нужен согласованный API
 
-[FE: экран и переход к результату](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-144) — высокий, зависит от API и макета
+[FE: экран и переход к результату](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/143) — высокий, зависит от API и макета
 
-[Testing: повтор, удалённый тест и доступ](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-145) — высокий, ждёт интеграции
+[Testing: повтор, удалённый тест и доступ](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/144) — высокий, ждёт интеграции
 
 ### Must · Минимальный профиль
 
-[Эпик «Страница Профиль»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-137) — ник и смена пароля
+[Эпик «Страница Профиль»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/136) — ник и смена пароля
 
-[История №132](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-132) — профиль и смена пароля
+[История №132](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/131) — профиль и смена пароля
 
-[BE: API профиля и смены пароля](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-146) — блокирующий, перед реализацией согласовать отзыв сессии
+[BE: API профиля и смены пароля](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/145) — блокирующий, перед реализацией согласовать отзыв сессии
 
-[FE: экран и форма смены пароля](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-147) — высокий, зависит от API и макета
+[FE: экран и форма смены пароля](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/146) — высокий, зависит от API и макета
 
-[Testing: смена, отзыв сессии и вход](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-148) — высокий, ждёт интеграции
+[Testing: смена, отзыв сессии и вход](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/147) — высокий, ждёт интеграции
 
-[ML: замеры генерации](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-126) — после отчёта сформулировать отдельное исправление с критериями
+[ML: замеры генерации](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/125) — после отчёта сформулировать отдельное исправление с критериями
 
 До оценки: принять спецификации и макеты, сверить API, получить оценки команды. Диапазон 28–41 ч по шести карточкам служит ориентиром. Дата refinement ожидает подтверждения SM.
 
 ## Структура бэклога и Backend-документация · 19 ноября
 
-[Эпик «Страница История тестов»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-151) → история «Открыть результат предыдущей попытки» → аналитика, макет, BE, FE и Testing.
+[Эпик «Страница История тестов»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/150) → история «Открыть результат предыдущей попытки» → аналитика, макет, BE, FE и Testing.
 
-[История тестов · пользовательская история](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-131) — завершённые собственные попытки, отдельный повтор и сохранение результатов после удаления теста.
+[История тестов · пользовательская история](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/130) — завершённые собственные попытки, отдельный повтор и сохранение результатов после удаления теста.
 
-[Эпик «Страница Профиль»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-137) → история «Посмотреть ник и сменить пароль» → аналитика, макет, BE, FE и Testing.
+[Эпик «Страница Профиль»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/136) → история «Посмотреть ник и сменить пароль» → аналитика, макет, BE, FE и Testing.
 
-[Профиль · пользовательская история](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-132) — свой ник, смена пароля с проверкой текущего, отзыв прежнего доступа и повторный вход.
+[Профиль · пользовательская история](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/131) — свой ник, смена пароля с проверкой текущего, отзыв прежнего доступа и повторный вход.
 
-[Актуализация Backend и базы данных](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-152) — задача типа «Задача», высокий приоритет. Обновить действующие технические страницы по принятой ревизии и получить ревью.
+[Актуализация Backend и базы данных](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/151) — задача типа «Задача», высокий приоритет. Обновить действующие технические страницы по принятой ревизии и получить ревью.
 
 Спецификации и макеты истории и профиля выполняются отдельными аналитическими подзадачами. Разработка страниц остаётся в кандидатах следующего спринта. В описаниях задач применены единые заголовки User Story, AC и DoD, списки критериев, ролевые условия приёмки и безопасности. Даты, оценки и назначения уточняются командой.
 
@@ -66,39 +66,39 @@
 
 История и профиль на реальном API. Незавершённые обязательные работы текущего спринта переносим только по итогам ревью. Спринт подтверждает команда.
 
-[№125 · [Analyst] Обновить базовую структуру приложения и отметить границы текущего MVP](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-125)
+[№125 · [Analyst] Обновить базовую структуру приложения и отметить границы текущего MVP](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/124)
 
-[№131 · Открыть результат предыдущей попытки](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-131)
+[№131 · Открыть результат предыдущей попытки](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/130)
 
-[№132 · Посмотреть ник и сменить пароль](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-132)
+[№132 · Посмотреть ник и сменить пароль](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/131)
 
-[№133 · [Analyst] Описать страницу «История тестов»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-133)
+[№133 · [Analyst] Описать страницу «История тестов»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/132)
 
-[№134 · [Analyst] Описать минимальный «Профиль»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-134)
+[№134 · [Analyst] Описать минимальный «Профиль»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/133)
 
-[№137 · Страница "Профиль"](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-137)
+[№137 · Страница "Профиль"](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/136)
 
-[№141 · [Analyst] Подготовить макет страницы «История тестов»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-141)
+[№141 · [Analyst] Подготовить макет страницы «История тестов»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/140)
 
-[№142 · [Analyst] Подготовить макет минимального «Профиля»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-142)
+[№142 · [Analyst] Подготовить макет минимального «Профиля»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/141)
 
-[№143 · [BE] Реализовать API списка завершённых попыток](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-143)
+[№143 · [BE] Реализовать API списка завершённых попыток](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/142)
 
-[№144 · [FE] Добавить экран «История тестов» и переход к результату](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-144)
+[№144 · [FE] Добавить экран «История тестов» и переход к результату](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/143)
 
-[№145 · [Testing] Проверить историю завершённых попыток](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-145)
+[№145 · [Testing] Проверить историю завершённых попыток](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/144)
 
-[№146 · [BE] Реализовать недостающий API профиля и смены пароля](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-146)
+[№146 · [BE] Реализовать недостающий API профиля и смены пароля](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/145)
 
-[№147 · [FE] Добавить минимальный экран профиля и форму смены пароля](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-147)
+[№147 · [FE] Добавить минимальный экран профиля и форму смены пароля](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/146)
 
-[№148 · [Testing] Проверить профиль, смену пароля и отзыв сессии](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-148)
+[№148 · [Testing] Проверить профиль, смену пароля и отзыв сессии](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/147)
 
-[№151 · Страница "История тестов"](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-151)
+[№151 · Страница "История тестов"](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/150)
 
-[№152 · [BE] Обновить документацию Backend и базы данных в Сфера.Знаниях](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-152)
+[№152 · [BE] Обновить документацию Backend и базы данных в Сфера.Знаниях](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/151)
 
-[№153 · [BE] Отзывать все прежние сессии после смены пароля](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-153)
+[№153 · [BE] Отзывать все прежние сессии после смены пароля](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/152)
 
 ## Решение PO перед планированием · 26 ноября
 
@@ -112,35 +112,35 @@ Must: история своих завершённых попыток с отк�
 
 [Профиль · спецификация](https://github.com/w1n73rr/tp_ivt_team6_2026/wiki/Sfera-1232)
 
-[№151 · Страница "История тестов"](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-151)
+[№151 · Страница "История тестов"](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/150)
 
-[№131 · Открыть результат предыдущей попытки](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-131)
+[№131 · Открыть результат предыдущей попытки](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/130)
 
-[№143 · [BE] Реализовать API списка завершённых попыток](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-143)
+[№143 · [BE] Реализовать API списка завершённых попыток](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/142)
 
-[№144 · [FE] Добавить экран «История тестов» и переход к результату](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-144)
+[№144 · [FE] Добавить экран «История тестов» и переход к результату](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/143)
 
-[№145 · [Testing] Проверить историю завершённых попыток](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-145)
+[№145 · [Testing] Проверить историю завершённых попыток](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/144)
 
-[№137 · Страница "Профиль"](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-137)
+[№137 · Страница "Профиль"](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/136)
 
-[№132 · Посмотреть ник и сменить пароль](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-132)
+[№132 · Посмотреть ник и сменить пароль](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/131)
 
-[№146 · [BE] Реализовать недостающий API профиля и смены пароля](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-146)
+[№146 · [BE] Реализовать недостающий API профиля и смены пароля](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/145)
 
-[№147 · [FE] Добавить минимальный экран профиля и форму смены пароля](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-147)
+[№147 · [FE] Добавить минимальный экран профиля и форму смены пароля](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/146)
 
-[№148 · [Testing] Проверить профиль, смену пароля и отзыв сессии](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-148)
+[№148 · [Testing] Проверить профиль, смену пароля и отзыв сессии](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/147)
 
-[№153 · [BE] Отзывать все прежние сессии после смены пароля](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-153)
+[№153 · [BE] Отзывать все прежние сессии после смены пароля](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/152)
 
-[[FE] Привести главную и навигацию к границам MVP](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-155)
+[[FE] Привести главную и навигацию к границам MVP](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/153)
 
-[[Testing] Проверить пограничные сценарии истории и профиля перед релизом](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-156)
+[[Testing] Проверить пограничные сценарии истории и профиля перед релизом](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/154)
 
 ## Пять сквозных сценариев приёмки MVP
 
-[Карточка аналитика](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-161)
+[Карточка аналитика](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/159)
 
 1. Войти → загрузить → открыть учебный материал. Материал доступен владельцу и остаётся в списке после обновления.
 
@@ -156,31 +156,31 @@ Must: история своих завершённых попыток с отк�
 
 Спринт «Хулиганы» — последняя реализация MVP. Сначала история и профиль, затем прозрачный статус генерации, защитные проверки и документация приёмки. Уточнить ёмкость и назначить владельцев новых работ.
 
-[generation](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-165)
+[generation](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/163)
 
-[generation-analysis](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-166)
+[generation-analysis](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/164)
 
-[generation-be](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-167)
+[generation-be](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/165)
 
-[generation-fe](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-168)
+[generation-fe](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/166)
 
-[generation-qa](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-169)
+[generation-qa](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/167)
 
-[docs](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-170)
+[docs](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/168)
 
-[security](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-171)
+[security](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/169)
 
-[notes](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-172)
+[notes](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/170)
 
 ## Расхождения перед завершением спринта · 30 ноября
 
-[Массовое удаление материалов](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-173)
+[Массовое удаление материалов](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/171)
 
-[Аналитика и макеты восьми экранов](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-174)
+[Аналитика и макеты восьми экранов](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/172)
 
-[Разбор множественных ответов](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-175)
+[Разбор множественных ответов](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/173)
 
-[Проверка зависимостей и образов](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-176)
+[Проверка зависимостей и образов](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/174)
 
 История и профиль остаются Must. При конфликте ёмкости работы списка оцениваются на refinement. Формула балла остаётся предметом решения PO.
 

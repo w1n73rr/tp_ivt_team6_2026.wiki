@@ -2,7 +2,7 @@
 
 # Требования к странице «Мои материалы»
 
-![image-20261020-131243456.png](assets/0e4c1add-f423-4ce8-b938-9ef4ac355090.png)
+![image-20261020-131243456.png](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/0e4c1add-f423-4ce8-b938-9ef4ac355090.png)
 
 [Макет страницы в figma](https://www.figma.com/design/NTsAsT4CLegPrSN38299Np/Untitled?node-id=0-1&t=NoVYeTLq0JGXAfow-1)
 
@@ -924,9 +924,9 @@ API-запросы, их успешные ответы и ошибки;
 
 DOCX можно скачать и посмотреть как текст в клиенте. Серверное inline-открытие для DOCX не поддерживается. Аналитика и QA должны сверить разницу между этим предпросмотром и открытием исходного документа.
 
-[Дефект массового удаления](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-173)
+[Дефект массового удаления](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/171)
 
-[Детальная сверка экранов](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-174)
+[Детальная сверка экранов](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/172)
 
 
 ---

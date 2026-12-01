@@ -10,7 +10,7 @@
 
 ## Объём работ
 
-Заморозить объём, устранить критичные дефекты, провести регресс [№88](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-88), проверить запуск по README другим участником. Подготовить демонстрационные данные, указать ревизию, прогнать программу по таймеру.
+Заморозить объём, устранить критичные дефекты, провести регресс [№88](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/94), проверить запуск по README другим участником. Подготовить демонстрационные данные, указать ревизию, прогнать программу по таймеру.
 
 ## Приёмка и итог
 
@@ -20,17 +20,17 @@
 
 ## Бэклог к рефайнменту · финальный спринт
 
-[Эпик «Финальный релиз и демонстрация»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-138) — стабильный MVP, общий стенд и итоговый показ
+[Эпик «Финальный релиз и демонстрация»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/137) — стабильный MVP, общий стенд и итоговый показ
 
-[История финального показа](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-139) — сценарий и воспроизводимость готовой сборки
+[История финального показа](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/138) — сценарий и воспроизводимость готовой сборки
 
-[DevOps: воспроизводимый запуск](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-149) — проверка на выбранном SHA другим участником
+[DevOps: воспроизводимый запуск](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/148) — проверка на выбранном SHA другим участником
 
-[Аналитик: сценарий итогового показа](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-150) — сверка сценария с принятыми функциями и результатами QA
+[Аналитик: сценарий итогового показа](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/149) — сверка сценария с принятыми функциями и результатами QA
 
-[PO/SM: финальная репетиция](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-140) — докладчики, таймер, общий стенд и запись фактического прогона
+[PO/SM: финальная репетиция](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/139) — докладчики, таймер, общий стенд и запись фактического прогона
 
-[Testing: регресс после деплоя](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-88) — существующая карточка, сверить её статус и объём на входе в спринт
+[Testing: регресс после деплоя](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/94) — существующая карточка, сверить её статус и объём на входе в спринт
 
 Планирование финального спринта после сверки ревизии, найденных дефектов и ёмкости. Дату подтверждает SM.
 
@@ -38,17 +38,17 @@
 
 Стабилизация и демо. BE и FE берут подтверждённые релизные дефекты. Реальный прогон ML, демо-данные и восстановление стенда закрепить при планировании. Спринт подтверждает команда.
 
-[№88 · [Testing] Провести регресс тестирования после деплоя приложения](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-88)
+[№88 · [Testing] Провести регресс тестирования после деплоя приложения](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/94)
 
-[№138 · Финальный релиз и демонстрация](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-138)
+[№138 · Финальный релиз и демонстрация](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/137)
 
-[№139 · Показать принятый MVP на стенде](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-139)
+[№139 · Показать принятый MVP на стенде](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/138)
 
-[№140 · [PO/SM] Согласовать и провести репетицию финального демо](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-140)
+[№140 · [PO/SM] Согласовать и провести репетицию финального демо](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/139)
 
-[№149 · [DevOps] Подтвердить воспроизводимый запуск финальной сборки](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-149)
+[№149 · [DevOps] Подтвердить воспроизводимый запуск финальной сборки](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/148)
 
-[№150 · [Analyst] Сверить сценарий финального демо с принятым MVP](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-150)
+[№150 · [Analyst] Сверить сценарий финального демо с принятым MVP](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/149)
 
 ## Календарь релиза и критерии выхода · 26 ноября
 
@@ -60,27 +60,27 @@ Go: 4 утверждённых сцены на том же теге, зелён�
 
 BE и FE исправляют подтверждённые дефекты релиза. QA перепроверяет изменённую версию. В Знаниях оставить карту проекта, актуальные ссылки, запуск, версии и способ повторить smoke. В сценарии отметить, где проверены ошибки и границы доступа.
 
-[№138 · Финальный релиз и демонстрация](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-138)
+[№138 · Финальный релиз и демонстрация](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/137)
 
-[№139 · Показать принятый MVP на стенде](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-139)
+[№139 · Показать принятый MVP на стенде](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/138)
 
-[№88 · [Testing] Провести регресс тестирования после деплоя приложения](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-88)
+[№88 · [Testing] Провести регресс тестирования после деплоя приложения](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/94)
 
-[№149 · [DevOps] Подтвердить воспроизводимый запуск финальной сборки](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-149)
+[№149 · [DevOps] Подтвердить воспроизводимый запуск финальной сборки](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/148)
 
-[№150 · [Analyst] Сверить сценарий финального демо с принятым MVP](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-150)
+[№150 · [Analyst] Сверить сценарий финального демо с принятым MVP](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/149)
 
-[№140 · [PO/SM] Согласовать и провести репетицию финального демо](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-140)
+[№140 · [PO/SM] Согласовать и провести репетицию финального демо](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/139)
 
-[[DevOps] Подготовить воспроизводимые демо-данные и сброс стенда](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-157)
+[[DevOps] Подготовить воспроизводимые демо-данные и сброс стенда](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/155)
 
-[[ML] Подтвердить реальную генерацию на релизной версии](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-158)
+[[ML] Подтвердить реальную генерацию на релизной версии](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/156)
 
-[[SM] Подготовить календарь релиза и пакет для команды приёмки](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-159)
+[[SM] Подготовить календарь релиза и пакет для команды приёмки](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/157)
 
 ## Финал · решение о готовности выпуска
 
-[PO · принять RC и оформить go/no-go](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-162)
+[PO · принять RC и оформить go/no-go](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/160)
 
 Регресс №88, запуск №149, сценарий №150, репетиция №140, демо-данные №157, реальная генерация №158, пакет №159. У каждой работы есть User Story, AC и DoD либо отдельные критерии проверки в её карточке. На финале используется результат пяти маршрутов спринта 5.
 
@@ -88,11 +88,11 @@ BE и FE исправляют подтверждённые дефекты рел
 
 После текущего спринта — короткая доводка, код-фриз, тег из master, регресс, решение go/no-go и взаимная приёмка. №88, №149, №150, №157–159 и №162 переиспользуются. Точную дату защиты подтвердит SM.
 
-[docs](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-170)
+[docs](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/168)
 
-[security](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-171)
+[security](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/169)
 
-[notes](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-172)
+[notes](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/170)
 
 ## Доказательства перед фризом · 30 ноября
 
@@ -104,13 +104,13 @@ GitHub dev и Сфера.Код совпадают на a49682b. Master совп
 
 Gitleaks просмотрел 153 доступных коммита без находок. Проверка lockfile FE дала пять предупреждений high, одно moderate и одно low. Влияние на выпуск, BE, образы и повторный прогон проверяются отдельно.
 
-[API и запуск](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-170)
+[API и запуск](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/168)
 
-[Безопасность](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-171)
+[Безопасность](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/169)
 
-[Зависимости и образы](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-176)
+[Зависимости и образы](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/174)
 
-[Решение по выпуску](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-162)
+[Решение по выпуску](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/160)
 
 
 ---

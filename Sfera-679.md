@@ -34,7 +34,7 @@
 
 Макеты текущей версии: [Мои материалы](https://www.figma.com/design/NTsAsT4CLegPrSN38299Np/?node-id=209-288) · [Загрузка](https://www.figma.com/design/NTsAsT4CLegPrSN38299Np/?node-id=209-436) · [Настройка генерации](https://www.figma.com/design/NTsAsT4CLegPrSN38299Np/?node-id=209-493) · [Ожидание генерации](https://www.figma.com/design/NTsAsT4CLegPrSN38299Np/?node-id=209-562) · [Все согласованные экраны TY5](https://www.figma.com/design/NTsAsT4CLegPrSN38299Np/?node-id=209-287).
 
-![codex-clipboard-585146a5-cf85-4928-816c-69a9956c77d1.png](assets/a1079113-0179-435c-8a77-0c2ce28b2469.png)
+![codex-clipboard-585146a5-cf85-4928-816c-69a9956c77d1.png](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/a1079113-0179-435c-8a77-0c2ce28b2469.png)
 
 
 ---

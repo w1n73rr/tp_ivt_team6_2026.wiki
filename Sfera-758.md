@@ -10,7 +10,7 @@
 
 ## Что сделано по карточкам
 
-Подготовлены аналитика и макеты, файловое хранилище, API материалов, загрузка, список, поиск и фильтрация. Оформлены кейсы и автотесты операций с материалами. [№26](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-26), [№27](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-27), [№33](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-33), [№35](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-35), [№36](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-36), [№37](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-37), [№38](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-38), [№46](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-46), [№57](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-57).
+Подготовлены аналитика и макеты, файловое хранилище, API материалов, загрузка, список, поиск и фильтрация. Оформлены кейсы и автотесты операций с материалами. [№26](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/34), [№27](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/35), [№33](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/40), [№35](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/42), [№36](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/43), [№37](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/44), [№38](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/45), [№46](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/53), [№57](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/62).
 
 ## Итог и ограничения
 

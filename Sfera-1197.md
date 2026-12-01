@@ -10,7 +10,7 @@
 
 ## Объём работ
 
-В работе: пройти свой тест, сохранить ответ, восстановить попытку после обновления и получить итог. Эпики [№96](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-96) и [№97](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-97). По [№126](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-126) — измерить качество генерации. На подготовку следующего спринта — макеты и спецификации [№133](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-133), [№134](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-134), сценарий ближайшего ревью [№135](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-135).
+В работе: пройти свой тест, сохранить ответ, восстановить попытку после обновления и получить итог. Эпики [№96](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/100) и [№97](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/101). По [№126](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/125) — измерить качество генерации. На подготовку следующего спринта — макеты и спецификации [№133](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/132), [№134](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/133), сценарий ближайшего ревью [№135](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/135).
 
 ## Приёмка и итог
 
@@ -292,7 +292,7 @@ Backend попыток есть в dev. Фактический итог запо
 
 Репетиция — накануне ревью или раньше, на том же стенде с теми же данными. Статус: ещё не проведена. После прогона записать дату, участников, полный SHA, материал и тест без данных доступа, фактическое время каждой сцены, ожидаемый и фактический итог, замечания, владельца исправления и результат перепроверки. QA подтверждает проверенные сцены, PO и SM сверяют программу и докладчиков.
 
-После ревью: принятые решения записать в комментарии затронутых карточек. Изменения продукта и дефекты внести в бэклог. [Карточка подготовки демо №128](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-128).
+После ревью: принятые решения записать в комментарии затронутых карточек. Изменения продукта и дефекты внести в бэклог. [Карточка подготовки демо №128](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/127).
 
 ### Текст синтетического материала
 
@@ -314,15 +314,15 @@ INNER JOIN возвращает только строки, для которых
 
 ## Аналитические подзадачи
 
-[№133 · История: спецификация](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-133) — описание своих завершённых попыток, сохранения результата и состояний экрана
+[№133 · История: спецификация](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/132) — описание своих завершённых попыток, сохранения результата и состояний экрана
 
-[История: макет](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-141) — Figma, список и состояния
+[История: макет](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/140) — Figma, список и состояния
 
-[№134 · Профиль: спецификация](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-134) — ник, смена пароля, ошибки и повторный вход
+[№134 · Профиль: спецификация](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/133) — ник, смена пароля, ошибки и повторный вход
 
-[Профиль: макет](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-142) — Figma, форма и состояния
+[Профиль: макет](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/141) — Figma, форма и состояния
 
-[№135 · Сценарий ревью](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-135) — сверка сценария с требованиями и макетами
+[№135 · Сценарий ревью](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/135) — сверка сценария с требованиями и макетами
 
 Спецификации и макеты разделены. Уточнить на рефайнменте, кто берёт каждый артефакт и какие новые подзадачи войдут в текущий спринт.
 
@@ -334,23 +334,23 @@ INNER JOIN возвращает только строки, для которых
 
 Приоритет сверки — карточки текущего спринта. Владелец добавляет применимые PR, Figma, Знания или тесты. PO и SM назначают владельца и срок там, где доказательство ещё надо восстановить.
 
-[№1](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-1) [№2](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-2) [№3](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-3) [№4](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-4) [№5](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-5) [№6](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-6) [№7](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-7) [№14](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-14) [№21](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-21) [№22](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-22) [№23](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-23) [№24](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-24) 
+[№1](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/10) [№2](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/9) [№3](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/11) [№4](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/12) [№5](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/13) [№6](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/14) [№7](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/15) [№14](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/22) [№21](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/29) [№22](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/30) [№23](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/32) [№24](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/31) 
 
-[№25](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-25) [№27](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-27) [№30](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-30) [№31](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-31) [№32](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-32) [№34](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-34) [№35](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-35) [№36](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-36) [№37](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-37) [№39](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-39) [№40](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-40) [№51](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-51) 
+[№25](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/33) [№27](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/35) [№30](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/38) [№31](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/54) [№32](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/39) [№34](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/41) [№35](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/42) [№36](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/43) [№37](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/44) [№39](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/46) [№40](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/47) [№51](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/58) 
 
-[№52](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-52) [№60](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-60) [№61](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-61) [№63](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-63) [№64](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-64) [№65](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-65) [№66](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-66) [№72](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-72) [№73](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-73) [№74](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-74) [№76](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-76) [№77](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-77) 
+[№52](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/59) [№60](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/65) [№61](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/66) [№63](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/68) [№64](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/69) [№65](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/70) [№66](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/71) [№72](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/76) [№73](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/78) [№74](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/79) [№76](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/81) [№77](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/82) 
 
-[№78](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-78) [№83](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-83) [№84](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-84) [№85](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-85) [№87](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-87) [№89](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-89) [№90](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-90) [№91](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-91) [№92](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-92) [№93](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-93) 
+[№78](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/83) [№83](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/88) [№84](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/89) [№85](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/90) [№87](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/92) [№89](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/93) [№90](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/95) [№91](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/96) [№92](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/97) [№93](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/98) 
 
 ### Типы задач и родители
 
 Справочник Сферы допускает текущие пары типов. Ниже 22 ролевые задачи текущего спринта под эпиками напрямую. Для новых работ используем структуру курса «Эпик → История → Подзадача». По этим карточкам PO и SM выбирают историю или фиксируют исключение с сохранением ключа, связей и артефактов.
 
-[№70](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-70) [№82](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-82) [№101](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-101) [№102](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-102) [№103](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-103) [№104](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-104) [№105](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-105) [№107](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-107) [№108](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-108) [№109](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-109) [№111](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-111) [№112](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-112) 
+[№70](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/74) [№82](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/87) [№101](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/105) [№102](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/106) [№103](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/107) [№104](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/108) [№105](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/109) [№107](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/111) [№108](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/112) [№109](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/114) [№111](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/115) [№112](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/116) 
 
-[№113](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-113) [№115](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-115) [№116](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-116) [№117](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-117) 
+[№113](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/117) [№115](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/118) [№116](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/119) [№117](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/120) 
 
-Отдельно проверить дубль [№136](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-136) и описание карточки [№89](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-89).
+Отдельно проверить дубль [№136](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-136) и описание карточки [№89](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/93).
 
 ### Договорённости, приёмка и работа команды
 
@@ -358,7 +358,7 @@ INNER JOIN возвращает только строки, для которых
 
 В истории master есть слияния через PR и откат №357. Сверить человеческие аппрувы и защиту основной ветки в Сфере.Код. Отдельно сверить ключи и пригодность старых веток к удалению.
 
-Новые кандидаты заведены заранее и связаны с [№129](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-129). До закрытия нужны дата refinement от SM, сверка аналитиком и QA, оценки команды и следующие шаги по открытым зависимостям. У сценария [№128](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-128) есть артефакт. Фактическая репетиция ожидает подтверждения.
+Новые кандидаты заведены заранее и связаны с [№129](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/128). До закрытия нужны дата refinement от SM, сверка аналитиком и QA, оценки команды и следующие шаги по открытым зависимостям. У сценария [№128](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/127) есть артефакт. Фактическая репетиция ожидает подтверждения.
 
 CI на dev для c009a53 прошёл серверные, интерфейсные, интеграционные проверки и поиск секретов. Один прогон приложен к №98, 99, 100, 110 и 118. Этот прогон проверяет сборку dev с контролируемым ML. [GitHub Actions](https://github.com/w1n73rr/tp_ivt_team6_2026/actions/runs/44130015943)
 
@@ -366,15 +366,15 @@ CI на dev для c009a53 прошёл серверные, интерфейсн
 
 ## Структура бэклога и Backend-документация · 19 ноября
 
-[Эпик «Страница История тестов»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-151) → история «Открыть результат предыдущей попытки» → аналитика, макет, BE, FE и Testing.
+[Эпик «Страница История тестов»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/150) → история «Открыть результат предыдущей попытки» → аналитика, макет, BE, FE и Testing.
 
-[История тестов · пользовательская история](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-131) — завершённые собственные попытки, отдельный повтор и сохранение результатов после удаления теста.
+[История тестов · пользовательская история](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/130) — завершённые собственные попытки, отдельный повтор и сохранение результатов после удаления теста.
 
-[Эпик «Страница Профиль»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-137) → история «Посмотреть ник и сменить пароль» → аналитика, макет, BE, FE и Testing.
+[Эпик «Страница Профиль»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/136) → история «Посмотреть ник и сменить пароль» → аналитика, макет, BE, FE и Testing.
 
-[Профиль · пользовательская история](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-132) — свой ник, смена пароля с проверкой текущего, отзыв прежнего доступа и повторный вход.
+[Профиль · пользовательская история](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/131) — свой ник, смена пароля с проверкой текущего, отзыв прежнего доступа и повторный вход.
 
-[Актуализация Backend и базы данных](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-152) — задача типа «Задача», высокий приоритет. Обновить действующие технические страницы по принятой ревизии и получить ревью.
+[Актуализация Backend и базы данных](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/151) — задача типа «Задача», высокий приоритет. Обновить действующие технические страницы по принятой ревизии и получить ревью.
 
 Спецификации и макеты истории и профиля выполняются отдельными аналитическими подзадачами. Разработка страниц остаётся в кандидатах следующего спринта. В описаниях задач применены единые заголовки User Story, AC и DoD, списки критериев, ролевые условия приёмки и безопасности. Даты, оценки и назначения уточняются командой.
 
@@ -414,31 +414,31 @@ CI на dev для c009a53 прошёл серверные, интерфейсн
 
 Просьба к каждому на сегодня: карточка, ссылка на результат, оставшийся блокер, ответственный и срок. Если результат пока отсутствует, называем это прямо. Первой просьбой к QA остаются владельцы №109 и №120. У №82 также нет исполнителя.
 
-[№70 · [Testing] Протестировать страницу генерации теста](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-70)
+[№70 · [Testing] Протестировать страницу генерации теста](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/74)
 
-[№82 · [Testing] Протестировать страницу "Тесты"](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-82)
+[№82 · [Testing] Протестировать страницу "Тесты"](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/87)
 
-[№108 · [Testing] Написать UI-автотесты для прохождения теста](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-108)
+[№108 · [Testing] Написать UI-автотесты для прохождения теста](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/112)
 
-[№109 · [Testing] Протестировать экран прохождения теста](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-109)
+[№109 · [Testing] Протестировать экран прохождения теста](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/114)
 
-[№116 · [Testing] Написать UI-автотесты для страницы результата теста](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-116)
+[№116 · [Testing] Написать UI-автотесты для страницы результата теста](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/119)
 
-[№117 · [Testing] Протестировать экран результата теста](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-117)
+[№117 · [Testing] Протестировать экран результата теста](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/120)
 
-[№120 · [Testing] Проверить отказ в доступе к чужим данным и раскрытие правильных ответов](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-120)
+[№120 · [Testing] Проверить отказ в доступе к чужим данным и раскрытие правильных ответов](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/123)
 
-[№133 · [Analyst] Описать страницу «История тестов»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-133)
+[№133 · [Analyst] Описать страницу «История тестов»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/132)
 
-[№134 · [Analyst] Описать минимальный «Профиль»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-134)
+[№134 · [Analyst] Описать минимальный «Профиль»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/133)
 
-[№135 · [Analyst] Подготовить сценарий ближайшего спринт-ревью](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-135)
+[№135 · [Analyst] Подготовить сценарий ближайшего спринт-ревью](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/135)
 
-[№141 · [Analyst] Подготовить макет страницы «История тестов»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-141)
+[№141 · [Analyst] Подготовить макет страницы «История тестов»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/140)
 
-[№142 · [Analyst] Подготовить макет минимального «Профиля»](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-142)
+[№142 · [Analyst] Подготовить макет минимального «Профиля»](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/141)
 
-[№152 · [BE] Обновить документацию Backend и базы данных в Сфера.Знаниях](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-152)
+[№152 · [BE] Обновить документацию Backend и базы данных в Сфера.Знаниях](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/151)
 
 ## Версия для репетиции · сверка 26 ноября
 
@@ -454,7 +454,7 @@ origin/master на 26 ноября: 605c6228e71b8a7b8eaa09bf576afe9be4e42dd9. П
 
 QA: ручное прохождение №109, проверка доступа №120 и список тестов №82 без исполнителей на момент проверки. После прогона на ВМ нужны SHA, фактический результат и ссылка на отчёт. Из новых работ владельцев и оценки утверждает команда.
 
-[Задача PO по порядку в карточках](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-130)
+[Задача PO по порядку в карточках](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/129)
 
 [История · основной фрейм](https://www.figma.com/design/NTsAsT4CLegPrSN38299Np/?node-id=253-3512)
 

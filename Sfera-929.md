@@ -2,7 +2,7 @@
 
 # Требования к экрану «Настройка генерации теста» и связанным состояниям
 
-![Настройка генерации.png](assets/8bb8a218-b68f-4d3a-b372-50bcc913b271.png)![Ожидание генерации.png](assets/e325792d-254c-4ddb-9449-8c96a3aec8f5.png)![Ошибка генерации.png](assets/2844e4cc-da96-4f65-a5fd-13bb452e3f46.png)
+![Настройка генерации.png](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/8bb8a218-b68f-4d3a-b372-50bcc913b271.png)![Ожидание генерации.png](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/e325792d-254c-4ddb-9449-8c96a3aec8f5.png)![Ошибка генерации.png](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/2844e4cc-da96-4f65-a5fd-13bb452e3f46.png)
 
 **Статус:** требования подготовлены по согласованному макету; API-контракт предварительный и подлежит согласованию FE/BE/ML.**Область:** MVP проекта «ИИ-помощник для подготовки к экзаменам».
 

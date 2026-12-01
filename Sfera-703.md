@@ -8,7 +8,7 @@
 
 Обновлено 18 ноября 2026 года. Документ предназначен разработчику, тестировщику и участнику, который принимает сопровождение ML. Изменения Cloud.ru находятся в PR feature/tpivt6_26-64-cloudru → dev. Пока PR не принят, для воспроизведения Cloud.ru нужна эта ветка. Проверенная база — dev c009a53, версия production-кода ML — 101fef7.
 
-[Код и инструкция в GitHub](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/738440310f3c3899d880e28d7c6b4b61e4e28968/backend/ML.md) · [Контрольные материалы](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/738440310f3c3899d880e28d7c6b4b61e4e28968/tests/fixtures/ml-control/README.md) · [Задача ML-64](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-64) · [Оценка качества №126](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-126)
+[Код и инструкция в GitHub](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/738440310f3c3899d880e28d7c6b4b61e4e28968/backend/ML.md) · [Контрольные материалы](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/738440310f3c3899d880e28d7c6b4b61e4e28968/tests/fixtures/ml-control/README.md) · [Задача ML-64](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/69) · [Оценка качества №126](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/125)
 
 ## Зачем нужен модуль
 

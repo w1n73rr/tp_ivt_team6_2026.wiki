@@ -1,6 +1,6 @@
 # Экран прохождения теста
 
-# ![image-20261112-224206293.png](assets/490b3f50-5cf6-4210-b73a-c5756191bcbc.png)
+# ![image-20261112-224206293.png](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/490b3f50-5cf6-4210-b73a-c5756191bcbc.png)
 
 
 

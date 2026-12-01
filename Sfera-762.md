@@ -20,19 +20,19 @@
 
 ## Карточки аналитиков
 
-[История тестов · спецификация](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-133)
+[История тестов · спецификация](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/132)
 
-[Профиль · спецификация](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-134)
+[Профиль · спецификация](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/133)
 
 ## История и профиль · подготовка к разработке
 
-[№133 · История: спецификация](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-133) — описание своих завершённых попыток, сохранения результата и состояний экрана
+[№133 · История: спецификация](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/132) — описание своих завершённых попыток, сохранения результата и состояний экрана
 
-[История: макет](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-141) — Figma, список и состояния
+[История: макет](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/140) — Figma, список и состояния
 
-[№134 · Профиль: спецификация](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-134) — ник, смена пароля, ошибки и повторный вход
+[№134 · Профиль: спецификация](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/133) — ник, смена пароля, ошибки и повторный вход
 
-[Профиль: макет](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-142) — Figma, форма и состояния
+[Профиль: макет](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/141) — Figma, форма и состояния
 
 ## Сверка экранов MVP · 30 ноября
 
@@ -54,7 +54,7 @@
 
 [История прохождения тестов](https://github.com/w1n73rr/tp_ivt_team6_2026/wiki/Sfera-1247)
 
-[Свести страницы и макеты](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-174)
+[Свести страницы и макеты](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/172)
 
 
 ---

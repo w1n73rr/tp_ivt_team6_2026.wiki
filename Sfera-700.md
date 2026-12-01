@@ -736,7 +736,8 @@ docker compose up -d --build --wait
 
 ## Полезные ссылки
 
-Репозиторий: [https://ssau.saas.sferaplatform.ru/sourcecode/projects/tp_ivt_team6_2026/repos/tp_ivt_team6_2026/code/browse/branch/master?view=dir](https://ssau.saas.sferaplatform.ru/sourcecode/projects/tp_ivt_team6_2026/repos/tp_ivt_team6_2026/code/browse/branch/master?view=dir)
+Репозиторий: [https://ssau.saas.sferaplatform.ru/sourcecode/projects/tp_ivt_team6_2026/repos/tp_ivt_team6_2026/code/browse/branch/master?view=dir](https://ssau.saas.sferaplatform.ru/sourcecode/projects/tp_ivt_team6_2026/repos/tp_ivt_team6_2026/code/browse/branch/master?view=dir)
+
 
 Документация API: [ссылка] 
 

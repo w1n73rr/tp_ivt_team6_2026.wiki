@@ -2,7 +2,7 @@
 
 # Требования к странице «Тесты»
 
-![StudyAI_Tests_editable_Figma 1.png](assets/feeef77b-50ca-45fe-ab8a-ef17896851e4.png)
+![StudyAI_Tests_editable_Figma 1.png](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/feeef77b-50ca-45fe-ab8a-ef17896851e4.png)
 
 ## 1. Назначение и границы
 

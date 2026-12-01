@@ -10,7 +10,7 @@
 
 ## Что сделано по карточкам
 
-В карточках завершены схема БД, базовые приложения, запуск в Docker, API регистрации и входа, интерфейс авторизации и главная. QA подготовил кейсы и автотесты входа и регистрации. [№5](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-5), [№8](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-8), [№11](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-11), [№19](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-19), [№20](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-20), [№21](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-21).
+В карточках завершены схема БД, базовые приложения, запуск в Docker, API регистрации и входа, интерфейс авторизации и главная. QA подготовил кейсы и автотесты входа и регистрации. [№5](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/13), [№8](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/16), [№11](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/19), [№19](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/27), [№20](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/28), [№21](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/29).
 
 ## Итог и ограничения
 

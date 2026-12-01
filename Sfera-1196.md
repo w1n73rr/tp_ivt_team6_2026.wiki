@@ -10,7 +10,7 @@
 
 ## Что сделано по карточкам
 
-В работе спринта есть генерация, параметры, состояния, ML-сервис, список и операции над сохранёнными тестами. Завершены API-проверки и тест-кейсы. Эпики [№59](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-59) и [№71](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-71) и проверки [№70](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-70) и [№82](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-82) продолжились после закрытия спринта. Постановка и макеты прохождения и результата подготовлены в [№90](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-90), [№91](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-91), [№92](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-92), [№93](https://ssau.saas.sferaplatform.ru/tasks/task/tpivt6_26-93).
+В работе спринта есть генерация, параметры, состояния, ML-сервис, список и операции над сохранёнными тестами. Завершены API-проверки и тест-кейсы. Эпики [№59](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/64) и [№71](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/77) и проверки [№70](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/74) и [№82](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/87) продолжились после закрытия спринта. Постановка и макеты прохождения и результата подготовлены в [№90](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/95), [№91](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/96), [№92](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/97), [№93](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/98).
 
 ## Итог и ограничения
 
