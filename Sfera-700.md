@@ -1,7 +1,5 @@
 # Backend
 
-# Backend
-
 ## Ответственные
 
 Гридяев Егор — Backend Lead
