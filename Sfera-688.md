@@ -38,3 +38,10 @@
 ---
 
 Перенесено из Сфера.Знаний, страница 688. Исходная версия 4.
+
+
+## Контракт и архитектура · tpivt6_26-168
+
+Актуальная схема и команды: [README dev](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/dev/README.md#архитектура-и-проверка-контракта--tpivt6_26-168). nginx проксирует /backend-api.yaml, /swagger-ui/ и /v3/api-docs в backend. Это устраняет попадание в HTML Angular. Потоки: браузер HTTP/WS → nginx → Spring Boot HTTP 8080 → PostgreSQL JDBC 5432 / SeaweedFS S3 HTTP 8333 / выбранный ML_PROVIDER HTTPS(SSE). OpenRouter и Cloud.ru — альтернативные провайдеры, ключи только серверные. CI smoke сверяет тип содержимого контракта.
+
+Задача: https://github.com/w1n73rr/tp_ivt_team6_2026/issues/168 . Проверка на релизном SHA/теге и повторение README другим участником отложены по указанию пользователя; независимую приёмку и время чужого прогона не выдумываем. Изменения dev не являются подтверждением обновления ВМ.
