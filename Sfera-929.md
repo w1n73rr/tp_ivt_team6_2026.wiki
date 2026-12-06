@@ -594,3 +594,8 @@ FE, BE, ML и Testing согласовали параметры и состоя�
 ---
 
 Перенесено из Сфера.Знаний, страница 929. Исходная версия 4.
+
+
+## Backend-восстановление статуса · tpivt6_26-165
+
+Существующий GET /api/generation-jobs/{jobId} читает устойчивую запись владельца из БД, включая stage/version, quizId после сохранения и терминальную ошибку. Клиент сохраняет jobId и после возвращения повторно подписывается/читает тот же ID. Ответ no-store; чтение не генерирует тест заново. Watchdog завершает зависшие задания. Проверки: GenerationControllerTest, GenerationWatchdogTest, QuizCrudIntegrationTest.completedJobCanBeRecoveredByNewHttpClientsWithoutRegeneration. Прогон отложен до завершения реализации всех BE-issues. Задача: https://github.com/w1n73rr/tp_ivt_team6_2026/issues/165 .
