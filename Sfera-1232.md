@@ -322,3 +322,5 @@ POST /api/auth/logout с текущим Bearer JWT возвращает 204 по
 ## Отзыв всех сессий · tpivt6_26-152
 
 Реализация уже использует единую транзакцию PasswordService: блокировка пользователя, смена hash пароля и увеличение session_version. PasswordIntegrationTest дополнен проверками двух прежних JWT на профиле, тестах и материалах и сохранности доступа другого аккаунта; JwtSessionVersionTest — изоляцией пользователей. Refresh-токенов нет. Общий повторный прогон и независимый аппрув пока не подтверждены. Задача: https://github.com/w1n73rr/tp_ivt_team6_2026/issues/152 .
+
+Уточнение архитектуры по ревью пользователя: AuthController.logout только вызывает AuthService.logout и возвращает 204. Получение текущего пользователя, чтение/проверка Bearer и вызов JwtService.revoke перенесены в AuthServiceImpl. Контракт HTTP и транзакция отзыва не изменились. Локально пройдены AuthServiceTest, GeneratedApiContractTest и LogoutTokenTest командой Gradle из README; внешние зависимости unit-тестов изолированы.
