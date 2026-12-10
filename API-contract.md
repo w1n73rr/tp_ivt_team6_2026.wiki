@@ -1,6 +1,6 @@
 # Контракт API
 
-Снимок OpenAPI из dev от 10 декабря. [Полная схема с телами и моделями](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/backend-api.yaml) · [исходник](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/dev/backend/backend-api.yaml) · [Swagger стенда](http://84.54.56.192/swagger-ui/index.html). Снимок публикуется вместе с документацией; после фиксации RC нужно сверить схему и `/v3/api-docs` установленной версии.
+Снимок OpenAPI RC `v1.0.0-rc.1` от 11 декабря (307852ec). [Полная схема с телами и моделями](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/backend-api.yaml) · [исходник](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/backend-api.yaml) · [Swagger стенда](http://84.54.56.192/swagger-ui/index.html). Снимок публикуется вместе с документацией; после фиксации RC нужно сверить схему и `/v3/api-docs` установленной версии.
 
 Публичные операции явно указаны ниже. У защищённых — Bearer JWT, владелец определяется сервером; точные отказы см. полную схему. Наличие операции в YAML НЕ означает её реализацию: контракт содержит расширения вне MVP и ответы 501. Нельзя считать их готовыми сценами.
 
@@ -62,3 +62,7 @@
 | `GET /api/progress` | Получить прогресс обучения | Bearer JWT | from (query); to (query); subjectId (query) | 200, 400, 404, 501, default |
 
 Это индекс всех операций схемы, а не утверждение о покрытии всех возможностей. Реализованный объём проверяется по [пяти сценариям](Acceptance-scenarios), [ограничениям](Known-limitations) и ответам установленного стенда.
+
+## Фактическая сверка схемы
+
+11декабря локальный работающий backend отдал `/backend-api.yaml`: все54 операции и модели совпали со схемой исходниковRC и опубликованнымYAML Wiki после разбора. [JSON проверки](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/api-schema-verification-rc1.json). Это не доказательство бизнес-реализации всех54 операций и не проверка версииВМ. Реальные ответыMust/ошибки/внеMVP сверяются в215.

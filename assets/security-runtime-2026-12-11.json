@@ -1,0 +1,190 @@
+{
+  "environment": "Local real API :8080 and frontend :3000; existing Compose",
+  "baseline": "Local backend identified by prior run as dev 2d3a1e8 equivalent",
+  "checks": [
+    {
+      "name": "Register A",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "Register B",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "Login second A session",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "Two distinct A JWTs",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "name": "A creates synthetic material",
+      "actual": 201,
+      "expected": 201,
+      "status": "PASS"
+    },
+    {
+      "name": "Anonymous POST",
+      "actual": 401,
+      "expected": 401,
+      "status": "PASS"
+    },
+    {
+      "name": "Anonymous PATCH",
+      "actual": 401,
+      "expected": 401,
+      "status": "PASS"
+    },
+    {
+      "name": "Anonymous DELETE",
+      "actual": 401,
+      "expected": 401,
+      "status": "PASS"
+    },
+    {
+      "name": "Anonymous logout",
+      "actual": 401,
+      "expected": 401,
+      "status": "PASS"
+    },
+    {
+      "name": "B GET A material",
+      "actual": 404,
+      "expected": 404,
+      "status": "PASS"
+    },
+    {
+      "name": "B PATCH A material",
+      "actual": 404,
+      "expected": 404,
+      "status": "PASS"
+    },
+    {
+      "name": "B DELETE A material",
+      "actual": 404,
+      "expected": 404,
+      "status": "PASS"
+    },
+    {
+      "name": "B GET A file",
+      "actual": 404,
+      "expected": 404,
+      "status": "PASS"
+    },
+    {
+      "name": "B GET nonexistent material",
+      "actual": 404,
+      "expected": 404,
+      "status": "PASS"
+    },
+    {
+      "name": "A list",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "A list verifies membership of A material",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "name": "B list",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "B list verifies membership of A material",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "name": "A1 logout",
+      "actual": 204,
+      "expected": 204,
+      "status": "PASS"
+    },
+    {
+      "name": "A1 revoked JWT",
+      "actual": 401,
+      "expected": 401,
+      "status": "PASS"
+    },
+    {
+      "name": "A2 still reads A material",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "Synthetic material remains and its name is unchanged",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "name": "B session still works",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "UI real material list GET",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "UI displays whole markup string as text",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "name": "UI does not create element from name",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    }
+  ],
+  "materialId": "1263da9c-4e6b-4427-9f2d-977f1374744b",
+  "outcome": "PASS",
+  "previousAttempt": {
+    "readiness": "API :8080 and FE :3000 timed out",
+    "status": "NOT TESTED",
+    "reason": "Local transport failed before first HTTP response in default execution profile"
+  },
+  "sourceEquivalence": {
+    "compared": [
+      "backend/src/main",
+      "backend/build.gradle.kts",
+      "backend/backend-api.yaml",
+      "frontend/src",
+      "frontend/package-lock.json",
+      "frontend/nginx.conf",
+      "docker-compose.yml",
+      "deploy/compose",
+      "backend/Dockerfile",
+      "frontend/Dockerfile"
+    ],
+    "differences": [
+      "backend/src/main/java/tech/genna/TY3/ml/MlConfiguration.java",
+      "docker-compose.yml"
+    ],
+    "mode": "git source comparison; neither release-image nor shared-VM runtime verification",
+    "releaseSha": "307852ec7ce6ceb847c63098a56be9b1e2d44fa2",
+    "localSourceBaseline": "2d3a1e8cbb5f739f50cc763a4526aba55efb17cf"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "sourceSha": "307852ec7ce6ceb847c63098a56be9b1e2d44fa2",
+  "runtimeBaseline": "2d3a1e8cbb5f739f50cc763a4526aba55efb17cf (main schema unchanged)",
+  "localUrl": "http://127.0.0.1:8080/backend-api.yaml",
+  "sameParsedSchema": true,
+  "operationCount": 54,
+  "normalizedSha256": "39f4b6b6b6fdfefc45cc02ce4f441d634e246620b6f00636e7dfde6320172a58",
+  "limit": "Schema equality, not proof every advertised operation is implemented or shared VM updated."
+}

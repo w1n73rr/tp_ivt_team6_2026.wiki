@@ -16,3 +16,5 @@
 - [Экраны и макеты](Sfera-762)
 - [Спринты](Sfera-601)
 - [Все документы / архив](Documents)
+
+[Чек-лист курса для приёмки](Acceptance-checklist) · [Наша самопроверка](Acceptance-self-check-2026-12-11) · [Бэклог 14–18 декабря](Final-week-backlog-2026-12-14) · [Безопасность RC](Security-evidence-RC).

@@ -1,0 +1,24 @@
+{
+  "sha": "307852ec7ce6ceb847c63098a56be9b1e2d44fa2",
+  "createdAt": "2026-12-10T20:47:25.873Z",
+  "scanner": "Trivy 0.77.0",
+  "gate": "clear",
+  "errors": [],
+  "jarSha256": "594a35d9cd9e504b3ebcf43a5dca4d07a8a319baee3295bc2e3c9188f72f19c3",
+  "blockers": 0,
+  "targets": [
+    "frontend-dependencies",
+    "backend-jar",
+    "backend-image",
+    "frontend-image",
+    "postgres-image",
+    "seaweedfs-image"
+  ],
+  "findingRecords": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 117,
+    "LOW": 5
+  },
+  "uniqueCveCountNotComputed": true
+}
