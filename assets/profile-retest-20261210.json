@@ -1,0 +1,106 @@
+{
+  "environment": "Existing tp_ivt_team6_2026; actual FE/BE/PostgreSQL. Application source matched dev2d3a1e8. No new containers or volumes.",
+  "scope": "Remaining profile cases; controlled503 for client load-error handling; accelerated browser clock tests client expiry, not server expiry. Server token rejection covered separately by API/CI. No credentials persisted.",
+  "checks": [
+    {
+      "check": "two real sessions",
+      "passed": true
+    },
+    {
+      "check": "wrong current status/code",
+      "passed": true
+    },
+    {
+      "check": "wrong current preserves both sessions",
+      "passed": true
+    },
+    {
+      "check": "unchanged status/code",
+      "passed": true
+    },
+    {
+      "check": "unchanged preserves both sessions",
+      "passed": true
+    },
+    {
+      "check": "short status/code",
+      "passed": true
+    },
+    {
+      "check": "short preserves both sessions",
+      "passed": true
+    },
+    {
+      "check": "long status/code",
+      "passed": true
+    },
+    {
+      "check": "long preserves both sessions",
+      "passed": true
+    },
+    {
+      "check": "blank status/code",
+      "passed": true
+    },
+    {
+      "check": "blank preserves both sessions",
+      "passed": true
+    },
+    {
+      "check": "unauthenticated profile rejected",
+      "passed": true
+    },
+    {
+      "check": "unauthenticated change rejected",
+      "passed": true
+    },
+    {
+      "check": "profile load error offers retry",
+      "passed": true
+    },
+    {
+      "check": "retry loads real profile",
+      "passed": true
+    },
+    {
+      "check": "mismatch blocked before PUT",
+      "passed": true
+    },
+    {
+      "check": "normal204 opens login",
+      "passed": true
+    },
+    {
+      "check": "double click sends exactly one PUT",
+      "passed": true
+    },
+    {
+      "check": "only currentPassword and newPassword sent",
+      "passed": true
+    },
+    {
+      "check": "successful UI change clears session",
+      "passed": true
+    },
+    {
+      "check": "both old sessions revoked",
+      "passed": true
+    },
+    {
+      "check": "old password rejected",
+      "passed": true
+    },
+    {
+      "check": "new password accepted",
+      "passed": true
+    },
+    {
+      "check": "client expiry clears session and redirects",
+      "passed": true
+    },
+    {
+      "check": "private page unavailable after expiry",
+      "passed": true
+    }
+  ]
+}
