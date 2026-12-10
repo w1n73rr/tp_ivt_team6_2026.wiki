@@ -8,9 +8,9 @@
 |---|---|
 | Запуск | [README dev](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/dev/README.md) |
 | Параметры без секретов | [.env.example](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/dev/.env.example) |
-| Контракт API | [backend-api.yaml](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/dev/backend/backend-api.yaml) |
-| Архитектура | [Техническая документация](Sfera-688) |
-| Требования | [Детальный анализ экранов](Sfera-762) |
+| Контракт API | [Контракт API](API-contract) |
+| Архитектура | [Архитектура](Architecture) |
+| Требования | [Истории и критерии](Acceptance-scenarios) |
 | Проверки | [Пять сквозных сценариев](5-сквозных-сценариев-для-приемки-MVP), [регресс #205](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/205) |
 | QA | [Профиль #147](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/147), [история #144](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/144), [безопасность #169](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/169) |
 | Сборки и версия | [Actions](https://github.com/w1n73rr/tp_ivt_team6_2026/actions), [теги](https://github.com/w1n73rr/tp_ivt_team6_2026/tags). Финальный тег пока не выбран |
@@ -62,3 +62,5 @@
 - Модель Cloud.ru: `deepseek-ai/DeepSeek-V4.1-Flash-1017`. Утверждено PO вместо удалённой V4-Flash. Стенд, по сообщению PO, уже использует замену; это ещё не независимая проверка его конфигурации.
 - #154 перенесена на 14–18 декабря, убрана из активных. #157 и #198 отменены решением PO, не считаются выполненными.
 - Ближайшее ревью 11 декабря демонстрирует фактическую версию, финальная репетиция и полный регресс остаются отдельными проверками. Нет обязательства читать SHA вслух.
+
+[Известные ограничения](Known-limitations) · [Release notes](Release-notes). Актуальная модель и версия обновляются по итогам CI/выкладки; прежние строки SHA выше — история подготовки, не финальный RC.
