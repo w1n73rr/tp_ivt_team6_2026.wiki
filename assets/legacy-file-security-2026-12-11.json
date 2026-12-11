@@ -1,0 +1,68 @@
+{
+  "environment": "existing local API, direct loopback :8080",
+  "checks": [
+    {
+      "name": "Anonymous POST",
+      "expected": 401,
+      "actual": 401,
+      "status": "PASS"
+    },
+    {
+      "name": "Anonymous GET",
+      "expected": 401,
+      "actual": 401,
+      "status": "PASS"
+    },
+    {
+      "name": "Anonymous DELETE",
+      "expected": 401,
+      "actual": 401,
+      "status": "PASS"
+    },
+    {
+      "name": "Synthetic account A",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "Synthetic account B",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "A uploads new synthetic file",
+      "expected": 201,
+      "actual": 201,
+      "status": "PASS"
+    },
+    {
+      "name": "B GET A file",
+      "expected": 404,
+      "actual": 404,
+      "status": "PASS"
+    },
+    {
+      "name": "B DELETE A file",
+      "expected": 204,
+      "actual": 204,
+      "status": "PASS"
+    },
+    {
+      "name": "A file preserved after B DELETE",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "name": "A original content preserved",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ],
+  "syntheticFileId": "238a4023-38e7-4c10-ac58-c35926529006",
+  "deleteSemantics": "204 for B uses its own namespace; same response as a nonexistent B object, A file preserved",
+  "outcome": "PASS"
+}

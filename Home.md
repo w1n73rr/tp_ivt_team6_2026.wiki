@@ -22,3 +22,7 @@
 [Команда](Sfera-361) · [Детальный анализ экранов и макеты](Sfera-762) · [Технический архив](Sfera-688) · [Спринты](Sfera-601) · [Scrum](Sfera-491) · [Все документы](Documents) · [История переезда](Migration).
 
 [Чек-лист курса для приёмки](Acceptance-checklist) · [Наша самопроверка](Acceptance-self-check-2026-12-11) · [Бэклог 14–18 декабря](Final-week-backlog-2026-12-14) · [Безопасность RC](Security-evidence-RC).
+
+[Backend по RC](Backend-reference) · [Модель данных и миграции](Data-model) · [Шаблон протокола](Acceptance-protocol) · [Вопросы ролям](Acceptance-role-questions).
+
+[Аудит закрытых карточек](Closed-issues-evidence-audit).
