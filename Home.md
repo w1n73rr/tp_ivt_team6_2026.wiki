@@ -4,7 +4,7 @@
 
 ## Приёмка: пройти по порядку
 
-1. [README — запуск и стенд](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/dev/README.md).
+1. [README — запуск и стенд](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/README.md).
 2. [Обзор — продукт, пользователь и границы](Product-overview).
 3. [Истории, критерии и пять связанных сценариев](Acceptance-scenarios).
 4. [Контракт API — методы, данные, ответы и доступ](API-contract).
