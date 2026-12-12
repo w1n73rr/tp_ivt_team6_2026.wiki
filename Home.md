@@ -5,7 +5,7 @@
 
 ## С чего начать
 
-1. [Запуск по README](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/README.md).
+1. [Запуск по README](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/master/README.md).
 2. [Что за продукт и для кого](Product-overview).
 3. [Три пользовательских сценария и ожидаемые результаты](User-journeys).
 4. [Контракт API](API-contract).
@@ -14,7 +14,7 @@
 
 ## Работа до финального показа
 
-[Восемь задач и порядок работы](Work-plan-2026-12-12) · [Доска](https://github.com/users/w1n73rr/projects/1) · [Сценарий финального демо](Final-demo-scenario).
+[Задачи и порядок работы](Work-plan-2026-12-12) · [Доска](https://github.com/users/w1n73rr/projects/1) · [Сценарий финального демо](Final-demo-scenario).
 
 На стенде установлен **v1.0.0-rc.2** (`2cc7780`). PO подтвердил создание теста из десяти вопросов; полный ручной прогон ещё нужен. [Версия и изменения](Release-notes).
 

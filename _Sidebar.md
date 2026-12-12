@@ -1,6 +1,6 @@
 [Главная](Home)
 
-1. [Запуск](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/README.md)
+1. [Запуск](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/master/README.md)
 2. [Обзор продукта](Product-overview)
 3. [Три сценария](User-journeys)
 4. [API](API-contract)
