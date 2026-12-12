@@ -2,7 +2,7 @@
 
 Кандидат от 12 декабря 2026: [v1.0.0-rc.2](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.2) → `2cc7780ac887f0f6d4febfaa2b5da979cacd9c61`. Dev/master выровнены; [PR218](https://github.com/w1n73rr/tp_ivt_team6_2026/pull/218) → dev → [PR219](https://github.com/w1n73rr/tp_ivt_team6_2026/pull/219) → master. Явно отключён thinking для DeepSeekV4 Cloud.ru, JSON-режим/валидация и прежние лимиты сохранены.
 
-Короткая проверка провайдера на сервере: HTTP200, `{"ok":true}`, finish_reason=stop, completion_tokens=6, reasoning_tokens=0. Это не ретест исходного DOCX/10/MULTIPLE и не SSE-путь приложения. 38 локальных тестов и полный CI dev успешны. [Master CI48987301013](https://github.com/w1n73rr/tp_ivt_team6_2026/actions/runs/48987301013): проверка приложения успешна, публикация образов на момент записи ещё выполняется.
+Короткая проверка провайдера на сервере: HTTP200, `{"ok":true}`, finish_reason=stop, completion_tokens=6, reasoning_tokens=0. Это не ретест исходного DOCX/10/MULTIPLE и не SSE-путь приложения. 38 локальных тестов и полный CI dev успешны. [Master CI48987301013](https://github.com/w1n73rr/tp_ivt_team6_2026/actions/runs/48987301013): SUCCESS, включая полную проверку приложения, сканирование и публикацию четырёх проверенных образов с тегом `sha-2cc7780ac887f0f6d4febfaa2b5da979cacd9c61`.
 
 ВМ подтверждённо обновлена до rc.1 пользователем 11 декабря: оба приложения307852ec healthy, HTTP200, БД/хранилище не перезапускались. Установка rc.2 пока НЕ подтверждена. Таймер автовыкладки остановлен; выбор старого CI требует исправления по206. PR217 содержит только проверочный скрипт и остаётся отдельно. Финальный GO не выдан,161/167/156 требуют полного ретеста. Старый тег rc.1 не перемещён.
 
