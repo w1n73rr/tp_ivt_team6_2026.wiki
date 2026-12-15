@@ -1,58 +1,35 @@
-# Backend reference
+# Как работает backend
 
-**Срез:** `v1.0.0-rc.1` (`307852ec`), исходный код тега (рабочий каталог не является названием ветки). Подготовлено по исходникам Product Owner; другой Backend-разработчик и потребитель API ещё не визировали. Это справка по реализации, не подтверждение принятия #151 или проверки на ВМ.
+[Архитектура и версии](Architecture) · [Модель данных](Data-model) · [Контракт API](API-contract) · [Swagger стенда](http://84.54.56.192/swagger-ui/index.html)
 
-## Ответственность и структура
+В релизном кандидате `v1.0.0-rc.2` и коммите `360bc75` серверный код одинаков. Это одно приложение Spring Boot. Контроллеры обрабатывают HTTP-запросы, сервисы применяют правила продукта, репозитории обращаются к PostgreSQL. Отдельный фоновый обработчик внутри приложения выполняет генерацию.
 
-Приложение Spring Boot предоставляет REST API, сохраняет состояние в PostgreSQL, файлы держит во внешнем S3-совместимом хранилище, а генерацию выполняет через ML-клиенты. Контроллеры реализуют generated OpenAPI interfaces; точные схемы запросов и ответов находятся в [API-contract.md](API-contract), здесь контракт не дублируется.
+## От входа до результата
 
-| Пакет/слой | Роль |
+| Действие | Что происходит на сервере |
 |---|---|
-| `controller` | HTTP адаптеры, берут пользователя из `CurrentUser`, делегируют сервисам |
-| `security`, `service/auth`, `service/jwt`, `service/user` | JWT, вход, регистрация, профиль и хеширование паролей |
-| `service/material`, `service/file`, `config/S3StorageConfig` | Проверка материалов, метаданные и хранение файлов |
-| `service/generation`, `ml`, `config` | Параметры, фоновая очередь заданий, стадии, worker/watchdog, ML адаптеры |
-| `service/quiz` | Чтение, переименование и удаление сохранённых генераций |
-| `service/attempt` | Запуск попытки, сохранение ответов, оценивание, завершение и история |
-| `repository` | SQL доступ к PostgreSQL; часть репозиториев использует JDBC |
-| `backend/src/main/resources/db/migration` | Flyway схема и эволюция БД |
+| Войти и открыть профиль | После `POST /api/auth/login` клиент использует JWT. Для `GET /api/users/me` сервер определяет пользователя по токену. Выход отзывает конкретный токен, успешная смена пароля через `PUT /api/users/me/password` отзывает все ранее выданные сессии. |
+| Загрузить материал | `POST /api/materials` связывает запись в БД с оригиналом в SeaweedFS. Для PDF и TXT доступно открытие через `GET /api/materials/{materialId}/file`. Для DOCX этот маршрут возвращает 415. Интерфейс скачивает оригинал через `/download` и показывает только текст. |
+| Создать тест | `POST /api/quizzes` с заголовком `Idempotency-Key` возвращает 202 и адрес задания. Повтор с тем же ключом и параметрами в пределах 24 часов возвращает то же задание. При изменении параметров с тем же ключом сервер отвечает 409. |
+| Получить вопросы | Обработчик извлекает текст, запрашивает модель и проверяет результат. Для множественного выбора допустимы **2 или 3 правильных варианта из 4**. Чередование количества правильных вариантов не задано. После сохранения тест появляется в `GET /api/quizzes`. |
+| Пройти тест | `POST /api/quizzes/{quizId}/attempts` начинает или возобновляет попытку. `PUT /api/attempts/{attemptId}/answers/{questionId}` сохраняет ответ. `POST /api/attempts/{attemptId}/complete` фиксирует результат. |
+| Вернуться к результату | `GET /api/attempts` показывает завершённые попытки владельца. `GET /api/attempts/{attemptId}/result` читает сохранённый результат даже после удаления теста. До завершения попытки ответ — 409 `RESULT_NOT_READY`. |
 
-## Сквозной путь
+## Как обновляется статус генерации
 
-1. **Auth/profile.** `AuthController` и `AuthService` обрабатывают регистрацию, вход и выход. JWT filter валидирует bearer token, security stateless; публичны register/login/google/password-reset routes, OpenAPI docs и health. Другие маршруты требуют аутентификации. Logout отзывает хеш токена; версия сессии пользователя позволяет инвалидировать ранее выданные сессии. Пароли кодируются password encoder (см. `PasswordHashing`), plaintext в таблицу не сохраняется.
-2. **Material.** Загрузка файла и CRUD материалов проходят через `FileController`/`MaterialController` и сервисы материала/файла. Файловые ключи строятся с owner UUID и scope; операции чтения/удаления требуют текущего владельца. Удаление файла может ставить запись в `material_file_cleanup` для повторной очистки.
-3. **Generation.** `GenerationController` принимает запрос с `Idempotency-Key`; `GenerationStore` ставит задание в очередь и хранит привязанные к нему данные материала/файла/предмета и параметры. Параметры фиксируются snapshot на принятом запуске. Worker извлекает текст документа, вызывает ML-клиент, проверяет и сохраняет результат; состояние задания доступно по HTTP и через WebSocket. Идемпотентный повтор использует исходное задание/snapshot.
-4. **Attempt/result.** Сохранённая генерация (quiz) читается как owner-scoped ресурс. Начало попытки сохраняет снимки quiz/questions; ответы записываются отдельно, завершение сохраняет расчётный результат и время завершения.
-5. **History/profile.** История попыток и dashboard ограничиваются UUID текущего пользователя. Профиль обслуживается `UserController`/`ProfileService`.
+Сервер хранит состояние в PostgreSQL. У задания есть статус `QUEUED`, `RUNNING`, `COMPLETED` или `FAILED`. Поля `stage` и `detailStage` уточняют текущий шаг. Номер `version` позволяет игнорировать устаревшие ответы.
 
-## Основные HTTP маршруты
+- **Экран генерации** опрашивает `GET /api/generation-jobs/{jobId}` каждые 2 секунды. При успехе интерфейс дополнительно читает сохранённый тест.
+- **Фоновая лента и страница состояния** получают `GET /api/generation-jobs` каждые 4 секунды. Быстрые этапы могут пройти между запросами. При возвращении к заданию проверяют конечное состояние и доступность теста либо сообщение об ошибке.
+- **WebSocket** `/api/ws/generation` реализован для отдельной подписки на сервере. Текущий интерфейс использует HTTP. Сервер проверяет сессию и владельца, отправляет новые версии состояния и закрывает подписку после успеха или ошибки.
+- **Поток ответа модели** обрабатывает сервер. Для Cloud.ru DeepSeek V4 установлен `thinking.type=disabled`. Переход к «Получаем ответ модели» запускает первый фрагмент самого ответа. Промежуточные рассуждения модели для этого не нужны.
 
-Все модели, поля, статусы и полные ответы — в [контракте API](API-contract). Список сгруппирован по фактическим API interfaces и контроллерам.
+[Экран генерации](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/frontend/src/app/features/generation/generation.ts#L171) · [Фоновая лента](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/frontend/src/app/features/generation/background-generation.ts#L33) · [Обработчик и WebSocket](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.2/backend/src/main/java/tech/genna/TY3/service/generation) · [Клиент модели](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.2/backend/src/main/java/tech/genna/TY3/ml)
 
-| Сценарий | Маршруты |
-|---|---|
-| Auth/profile | `/api/auth/register`, `/api/auth/login`, `/api/auth/logout`; профиль и смена пароля — `/api/users/...` |
-| Файлы/материалы | `GET /api/materials/{materialId}/file и /download`; CRUD и пакетное удаление `/api/materials...` |
-| Генерация | `POST /api/quizzes`, `GET /api/generation-jobs/{jobId}`, `GET /api/generation/parameters и GET /api/quizzes/generation-options`; восстановление списка заданий `GET /api/generation-jobs`; WS `/api/ws/generation` |
-| Сохранённые quiz | `/api/quizzes...` — создание генерацией, получение списка/деталей, rename/delete |
-| Попытки и результаты | `/api/attempts...` — история; start по quiz; чтение попытки, сохранение ответа, завершение и результат |
-| Аналитика | dashboard endpoint из `AnalyticsApi` |
+## Доступ и границы контракта
 
-## Доступ, ошибки и ограничения
+Spring Security проверяет JWT. При чтении личных данных сервер учитывает владельца. Новые пароли хешируются PBKDF2-HMAC-SHA256. Ранее сохранённые хеши BCrypt поддерживаются при входе.
 
-Проверка владельца встроена в сервисные/репозиторные запросы (например, quiz и attempt выбираются с `user_id`/owner; job lookup проверяет владельца). Для чужого/несуществующего ресурса API не должен раскрывать наличие чужих записей: типично возвращается 404. Ошибки авторизации: 401 `AUTHENTICATION_REQUIRED`/`INVALID_CREDENTIALS`; 403 `ACCESS_DENIED`; валидация 400 `VALIDATION_ERROR`; конфликты 409; превышение размера файла 413 `FILE_TOO_LARGE`; неожиданные ошибки — 500 `INTERNAL_ERROR`. Generation failure возвращает allowlisted error code; внутренний текст зависимости не включается.
+В [OpenAPI](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/backend/backend-api.yaml) описаны **54 операции**, включая заготовки с ответом 501. При сборке OpenAPI Generator 7.20.0 создаёт интерфейсы и модели. Дополнительно в [FileController](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/backend/src/main/java/tech/genna/TY3/controller/FileController.java) есть три старые операции вне YAML — `POST /api/files`, `GET /api/files/{fileId}` и `DELETE /api/files/{fileId}`. Для пользовательских сценариев используйте маршруты материалов.
 
-Подтверждённые конфигурацией значения ML: максимум output tokens 12000 для OpenRouter и Cloud.ru; Cloud.ru timeout 120 секунд; общий ML timeout 240 секунд. Это пределы конфигурации, не гарантия фактической длительности/ответа модели. Не секретные имена переменных и defaults перечислены в `.env.example`; значения секретов сюда не переносятся.
-
-## Ссылки на реализацию
-
-Ссылки закреплены за `v1.0.0-rc.1`:
-
-- [backend source](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.1/backend/src/main/java/tech/genna/TY3)
-- [database migrations](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.1/backend/src/main/resources/db/migration)
-- [API contract](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/backend-api.yaml)
-- [example environment configuration](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/.env.example)
-
-## Legacy API вне статической схемы
-
-FileController также объявляет `POST /api/files` и `GET/DELETE /api/files/{fileId}`. Эти три маршрута существуют в коде, но не включены в54операции backend-api.yaml. Это конкретный пробел полноты машинного контракта, учтённый в215. Они не используются текущим frontend по поиску ссылок. Не удалять без проверки совместимости. Подробности и фактический smoke — в [контракте](API-contract).
+[Код сервера на теге](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.2/backend/src/main/java/tech/genna/TY3) · [Подробная документация в master](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/master/docs/backend)

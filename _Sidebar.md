@@ -1,16 +1,22 @@
-[Главная](Home)
+[Главная](Home) · [Стенд](http://84.54.56.192)
 
-1. [Запуск](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/master/README.md)
-2. [Обзор продукта](Product-overview)
-3. [Три сценария](User-journeys)
-4. [API](API-contract)
-5. [Архитектура](Architecture)
-6. [Ограничения](Known-limitations)
+### Приёмка
 
-[План работы](Work-plan-2026-12-12) · [Финальное демо](Final-demo-scenario)
+- [Вход и запуск](Acceptance-package)
+- [Три сценария](User-journeys)
+- [Материалы](Demo-materials)
+- [Истории и критерии](Acceptance-scenarios)
+- [Результаты проверок](Regression-2026-12-15)
+- [План показа](Final-demo-scenario)
 
-[Release notes](Release-notes) · [Пакет приёмки](Acceptance-package)
+### Устройство проекта
 
-[Демо-доступ](Demo-access) · [Чек-лист](Acceptance-checklist)
+- [Обзор](Product-overview)
+- [Архитектура и стек](Architecture)
+- [База данных](Data-model)
+- [Backend](Backend-reference)
+- [Контракт API](API-contract)
 
-[Все документы и архив](Documents)
+[Релиз](Release-notes) · [Ограничения](Known-limitations)
+
+[Задачи](Work-plan-2026-12-12) · [Архив](Documents)

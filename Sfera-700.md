@@ -1,5 +1,7 @@
 # Backend
 
+> Архивная страница. Для текущей приёмки откройте [Backend](Backend-reference).
+
 ## Ответственные
 
 Гридяев Егор — Backend Lead

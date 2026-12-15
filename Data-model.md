@@ -1,28 +1,12 @@
-# Data model
+# База данных и связи
 
-**Срез:** `v1.0.0-rc.1` (`307852ec`). Описание составлено по Flyway SQL и используемым repository/service; SQL не исполнялся. Это прямой справочник по исходникам, ещё не завизированный другим Backend-разработчиком или потребителем API. Не является подтверждением принятия #151 или проверки на ВМ.
+[Архитектура](Architecture) · [Сервер приложения](Backend-reference) · [Все миграции Flyway](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.2/backend/src/main/resources/db/migration)
 
-## Таблицы и назначение
+PostgreSQL 16 хранит данные приложения. Оригиналы учебных файлов находятся в SeaweedFS. Схема сверена по 13 миграциям Flyway от V1 до V14 в `v1.0.0-rc.2` и `360bc75`. Файла V5 в репозитории нет.
 
-| Таблица | Роль и важные поля/связи |
-|---|---|
-| `users` | Учётная запись: UUID, username/email unique, password hash, role; позднее `session_version`, `display_name` |
-| `revoked_sessions` | Хеш отозванного токена и срок действия (`token_hash`, `expires_at`); прямой FK к user нет |
-| `subjects` | Предмет принадлежит пользователю; уникально имя в пределах владельца |
-| `tags` | Метка предмета; уникально имя в пределах предмета |
-| `materials` | Метаданные материала: owner, subject, unique file_id, имя/тип/размер/status/raw_text |
-| `material_tags` | Связь материала с тегом (PK пара); удаление материала каскадно удаляет связи |
-| `material_file_cleanup` | Отложенная очистка внешнего файла; намеренно без FK, чтобы запись переживала удаление владельца/сущности |
-| `generation_options` | Каталог доступных значений и defaults для количества, сложности, типа вопроса |
-| `generation_settings_snapshots` | Неизменяемые значения параметров, выбранных для job; `job_id` PK, без FK в этом SQL |
-| `generation_jobs` | Запрос/состояние фоновой генерации, owner, idempotency key, данные материала/предмета, статус/stage, claim/lease и ошибки |
-| `quizzes` | Сохранённый результат генерации: owner, `job_id` unique FK, `summary_json`, `result_json` |
-| `attempts` | Прохождение: owner, quiz UUID без FK, quiz/questions/answers snapshots, status, result snapshot и timestamps |
-| `attempt_start_requests` | Идемпотентный ключ старта → attempt; FK owner и attempt, при удалении attempt ключ удаляется каскадно |
+## Схема связей
 
-Структура `summary_json`, `result_json`, `quiz_json`, `questions_json`, `answers_json` хранится как JSON-текст. Поля вопросов и вариантов не вынесены в отдельные реляционные таблицы в этих миграциях.
-
-## Связи и удаление
+Линии обозначают внешние ключи в PostgreSQL. У одного задания генерации может быть максимум один сохранённый тест. У пользователя может быть много попыток.
 
 ```mermaid
 erDiagram
@@ -40,28 +24,38 @@ erDiagram
   attempts ||--o{ attempt_start_requests : replays
 ```
 
-Схема показывает FK, где они созданы; `attempts.quiz_id` намеренно без FK. На удаление quiz это важно: удаление строки quiz не удаляет попытки. `attempts` хранит независимые quiz/questions snapshots, а `result_json` записывается при завершении, поэтому история/результат переживают удаление исходного quiz и материала. Материал не является FK в `generation_jobs`: job сохраняет идентификаторы и текстовые сведения для фонового выполнения/аудита; миграция явно отмечает, что quiz snapshot переживает удаление материала. `generation_jobs` ссылается FK на пользователя; `quizzes` — на job и пользователя. Для этих связей в SQL не задано `ON DELETE CASCADE`, поэтому не следует предполагать каскадную очистку.
+В схеме показаны все 12 внешних ключей. Четыре таблицы без внешних ключей перечислены отдельно ниже.
 
-`subjects.user_id` и `tags.subject_id` имеют каскадное удаление. `material_tags.material_id` каскадируется при удалении материала; `tag_id` не каскадируется. `attempt_start_requests.attempt_id` каскадируется при удалении попытки. Отложенная очистка файла намеренно не зависит FK от живых записей.
+## Почему история сохраняется
 
-## Эволюция схемы — фактические migration files
+1. **Материал → тест.** В `generation_jobs` остаются идентификаторы и названия материала и предмета. У `material_id` нет внешнего ключа на `materials`. Удаление исходного файла и материала сохраняет уже созданный тест.
+2. **Тест → попытка.** При старте в `attempts` копируются сведения о тесте и вопросы. Поле `quiz_id` хранит идентификатор без внешнего ключа на `quizzes`. После удаления теста завершённая попытка по-прежнему открывается, повтор по удалённому тесту недоступен.
+3. **Попытка → история.** У пользователя может быть только одна активная попытка данного теста. После завершения сервер сохраняет `result_json` и время `completed_at`. Следующее прохождение создаёт отдельную запись.
 
-Нумерация отражает только реально существующие файлы; в последовательности нет `V5`.
+## Таблицы
 
-| Файл | Изменение |
+| Таблица | Назначение и ограничения |
 |---|---|
-| [`V1__Initial_Schema.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V1__Initial_Schema.sql) | `users` |
-| [`V2__Create_Subjects_And_Tags.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V2__Create_Subjects_And_Tags.sql) | `subjects`, `tags`, ownership/уникальность |
-| [`V3__Create_Materials.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V3__Create_Materials.sql) | `materials`, `material_tags`, `material_file_cleanup` |
-| [`V4__Generation_Parameters.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V4__Generation_Parameters.sql) | `generation_options`, `generation_settings_snapshots` |
-| [`V6__Generation_Jobs_And_Quizzes.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V6__Generation_Jobs_And_Quizzes.sql) | `generation_jobs`, `quizzes` |
-| [`V7__Generation_Stages.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V7__Generation_Stages.sql) | job stage/detail/version/ML sequence и индексы очереди/lease |
-| [`V8__Quiz_Name_Lookup.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V8__Quiz_Name_Lookup.sql) | owner-scoped индекс имени quiz из JSON summary |
-| [`V9__Attempts.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V9__Attempts.sql) | `attempts` и индекс owner/history; quiz snapshots независимы от FK |
-| [`V10__Attempt_Completion.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V10__Attempt_Completion.sql) | `result_json`, `completed_at` и проверка согласованности статуса |
-| [`V11__Unique_Active_Attempts.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V11__Unique_Active_Attempts.sql) | Один активный attempt на пользователя/quiz; `attempt_start_requests` и перенос ключей для replay |
-| [`V12__User_Session_Version.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V12__User_Session_Version.sql) | Версия сессии пользователя |
-| [`V13__User_Display_Name.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V13__User_Display_Name.sql) | `display_name` |
-| [`V14__Revoked_Sessions.sql`](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.1/backend/src/main/resources/db/migration/V14__Revoked_Sessions.sql) | `revoked_sessions` |
+| `users` | Учётная запись. Логин и почта уникальны. Хранит хеш пароля, имя, роль и версию сессий `session_version`. |
+| `subjects`, `tags` | Название предмета уникально у владельца, название метки — внутри предмета. |
+| `materials` | Владелец, предмет, название, формат, размер и уникальный `file_id`. Файл PDF, DOCX или TXT занимает от 1 байта до 10 МиБ. |
+| `material_tags` | Пары материала и метки. При удалении материала его связи с метками удаляются. |
+| `generation_jobs` | Владелец, запрос, параметры материала, ключ повторного запроса, статус, этап, версия и код ошибки. |
+| `quizzes` | Ровно одно задание на тест, уникальный `job_id`. В `summary_json` хранится описание теста, в `result_json` — его содержимое. |
+| `attempts` | Владелец, сведения о тесте, вопросы, ответы, состояние, время и итог. Поля с суффиксом `_json` хранят JSON как текст. |
+| `attempt_start_requests` | Связывает пользователя и ключ повторного запроса с попыткой. Защищает от дублирования старта. |
 
-[Полный каталог миграций по tag](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.1/backend/src/main/resources/db/migration) · [Репозитории backend](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.1/backend/src/main/java/tech/genna/TY3/repository)
+### Таблицы без внешних ключей
+
+| Таблица | Зачем она нужна |
+|---|---|
+| `revoked_sessions` | Хеш отозванного токена и срок его действия. |
+| `material_file_cleanup` | Очередь очистки файлов в SeaweedFS. Запись об удалении переживает удаление материала. |
+| `generation_options` | Доступные количества вопросов, уровни сложности, типы вопросов и значения по умолчанию. |
+| `generation_settings_snapshots` | Параметры на момент запуска. Приложение связывает их с заданием через `job_id`, поэтому изменение каталога не меняет принятый запрос. |
+
+## Где проверять правила
+
+- [Создание задания и сохранение теста](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/backend/src/main/java/tech/genna/TY3/service/generation/GenerationStore.java).
+- [Сохранение попытки](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/backend/src/main/resources/db/migration/V9__Attempts.sql), [фиксация результата](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/backend/src/main/resources/db/migration/V10__Attempt_Completion.sql), [ограничение на одну активную попытку](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/backend/src/main/resources/db/migration/V11__Unique_Active_Attempts.sql).
+- [Три сценария проверки через интерфейс](User-journeys).
