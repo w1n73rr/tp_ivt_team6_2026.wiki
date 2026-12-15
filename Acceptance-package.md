@@ -2,15 +2,15 @@
 
 1. Откройте [стенд](http://84.54.56.192) и нажмите **Войти**. Используйте учебную учётную запись, которую команда передаст лично. На стенде ключ модели вводить не нужно. Используйте только вымышленные данные и уникальный учебный пароль.
 2. Скачайте [конспект](Demo-materials) и пройдите [три сценария](User-journeys). Сравните результаты с [критериями](Acceptance-scenarios).
-3. Откройте [репозиторий](https://github.com/w1n73rr/tp_ivt_team6_2026), [тег RC2](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.2) и [отчёт проверок](Regression-2026-12-15). Уточните у команды, какой тег установлен на момент проверки.
+3. Откройте [репозиторий](https://github.com/w1n73rr/tp_ivt_team6_2026), [тег RC3](https://github.com/w1n73rr/tp_ivt_team6_2026/tree/v1.0.0-rc.3) и [отчёт проверок](Regression-2026-12-15). Уточните у команды, какой тег установлен на момент проверки.
 
 ## Если запускаете локально
 
-Используйте [README тега RC2](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/README.md) и [пример настроек](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/.env.example). Для чистой установки выберите тег при клонировании через `git clone --branch v1.0.0-rc.2 --single-branch https://github.com/w1n73rr/tp_ivt_team6_2026.git`.
+Используйте [README тега RC3](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.3/README.md) и [пример настроек](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.3/.env.example). Для чистой установки выберите тег при клонировании через `git clone --branch v1.0.0-rc.3 --single-branch https://github.com/w1n73rr/tp_ivt_team6_2026.git`.
 
 - Сначала проверьте `docker compose ls`. Если уже работает часть проекта, используйте его исходное имя, файлы Compose и настройки. Сохраните существующий `.env` и данные. Если порт занят другим проектом, не останавливайте его без согласования.
 - Когда локальный PostgreSQL занимает порт 5432, укажите в `.env` свободный порт, например `POSTGRES_PORT=15432`. Это порт на компьютере. Внутренний порт БД остаётся 5432. Повторите проверку конфигурации и запуск из README.
-- В RC2 четыре локальных секрета заполняют вручную. Скрипт подготовки `.env` появился позднее в master.
+- Для первого запуска используйте `python3 deploy/scripts/init-local-env.py` или `py -3 deploy/scripts/init-local-env.py` на Windows. Существующий .env сохраните.
 - После запуска зайдите на [localhost:3000](http://localhost:3000), зарегистрируйтесь, загрузите и откройте TXT. Это можно проверить без ключа модели. Для создания нового теста локально потребуется отдельный ключ на сервере.
 
-[Замеры запуска](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/221#issuecomment-7702325894) · [Версия](Release-notes) · [Ограничения](Known-limitations) · [Схема](Architecture) · [API](API-contract)
+[Замеры предыдущего RC2](https://github.com/w1n73rr/tp_ivt_team6_2026/issues/221#issuecomment-7702325894) · [Версия](Release-notes) · [Ограничения](Known-limitations) · [Схема](Architecture) · [API](API-contract)
