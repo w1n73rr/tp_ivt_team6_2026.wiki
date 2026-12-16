@@ -1,5 +1,7 @@
 # Контракт API
 
+> В [PR #238](https://github.com/w1n73rr/tp_ivt_team6_2026/pull/238) подготовлена новая операция начала заново незавершённой попытки. Её контракт находится в OpenAPI этого PR. В схему установленного RC3 она пока не входит.
+
 > [RC3](Release-notes) опубликован. В RC3 изменились сообщения регистрации, README и выбор сборки на ВМ. Проверки предыдущих версий сохраняют исходные даты и границы.
 
 [Swagger стенда](http://84.54.56.192/swagger-ui/index.html) · [Схема со стенда](http://84.54.56.192/backend-api.yaml) · [Копия YAML](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/backend-api.yaml) · [Исходник RC2](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/backend/backend-api.yaml)
