@@ -1,12 +1,12 @@
 # Контракт API
 
-> В [PR #238](https://github.com/w1n73rr/tp_ivt_team6_2026/pull/238) подготовлена новая операция начала заново незавершённой попытки. Её контракт находится в OpenAPI этого PR. В схему установленного RC3 она пока не входит.
+> [RC4](Release-notes) содержит повторное создание тестов и начало попытки заново с подтверждением. Установка на ВМ и ручной ретест этой версии ещё не подтверждены.
 
-> [RC3](Release-notes) опубликован. В RC3 изменились сообщения регистрации, README и выбор сборки на ВМ. Проверки предыдущих версий сохраняют исходные даты и границы.
 
-[Swagger стенда](http://84.54.56.192/swagger-ui/index.html) · [Схема со стенда](http://84.54.56.192/backend-api.yaml) · [Копия YAML](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/backend-api.yaml) · [Исходник RC2](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.2/backend/backend-api.yaml)
 
-15 декабря сравнили схемы со стенда, из тега RC2 и из Wiki. После разбора YAML все три совпали. В таблице ниже сверены 54 операции на 43 путях и коды ответов. Совпадение схем не устанавливает версию приложения и не подтверждает выполнение каждой операции.
+[Swagger стенда](http://84.54.56.192/swagger-ui/index.html) · [Схема со стенда](http://84.54.56.192/backend-api.yaml) · [Копия YAML](https://raw.githubusercontent.com/wiki/w1n73rr/tp_ivt_team6_2026/assets/backend-api.yaml) · [Исходник RC4](https://github.com/w1n73rr/tp_ivt_team6_2026/blob/v1.0.0-rc.4/backend/backend-api.yaml)
+
+15 декабря сравнили схемы со стенда, из тега RC2 и из Wiki. После разбора YAML все три совпали. В RC3 было 54 операции на 43 путях. Для RC4 указатель и YAML обновлены по исходникам: 55 операций на 44 путях. Схема RC4 с работающей ВМ после выкладки ещё не сверена. Совпадение схем не устанавливает версию приложения и не подтверждает выполнение каждой операции.
 
 Для защищённых запросов нужен Bearer JWT. Владельца определяет сервер. Тела и модели ответов приведены в YAML. Часть расширений возвращает 501. Ориентируйтесь на [критерии трёх сценариев](Acceptance-scenarios) и [ограничения](Known-limitations).
 
@@ -58,6 +58,7 @@
 | `POST /api/quizzes/{quizId}/attempts` | Начать, продолжить или повторить прохождение своего теста | Bearer JWT | #/components/parameters/QuizId (ref); #/components/parameters/AttemptStartIdempotencyKey (ref) | 200, 201, 400, 401, 409, 404, default |
 | `GET /api/attempts` | Получить завершённые попытки текущего пользователя | Bearer JWT | #/components/parameters/Page (ref); #/components/parameters/Size (ref) | 200, 400, 401, 503, default |
 | `GET /api/attempts/{attemptId}` | Получить попытку для продолжения после перезагрузки страницы | Bearer JWT | #/components/parameters/AttemptId (ref) | 200, 404, default |
+| `POST /api/attempts/{attemptId}/restart` | Начать активный тест заново после подтверждения | Bearer JWT, только владелец | UUID attemptId; UUID Idempotency-Key; без тела | 201 новая пустая попытка; 200 повтор; 400, 401, 404, 409, default |
 | `PUT /api/attempts/{attemptId}/answers/{questionId}` | Сохранить или изменить ответ либо пропуск вопроса | Bearer JWT | #/components/parameters/AttemptId (ref); #/components/parameters/QuestionId (ref); application/json: SaveAnswerRequest | 200, 400, 404, 409, default |
 | `POST /api/attempts/{attemptId}/complete` | Завершить попытку и вычислить результат | Bearer JWT | #/components/parameters/AttemptId (ref) | 200, 404, 409, default |
 | `POST /api/attempts/{attemptId}/abandon` | Отказаться от незавершённой попытки | Bearer JWT | #/components/parameters/AttemptId (ref) | 204, 404, 409, 501, default |
